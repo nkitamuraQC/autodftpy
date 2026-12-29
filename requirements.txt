@@ -1,5 +1,5 @@
 ase
-pymatgen>=2025.10.7
+pymatgen
 periodictable
 numpy
 seekpath
